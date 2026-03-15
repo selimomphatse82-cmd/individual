@@ -1,0 +1,58 @@
+=== 2026-03-13 16:51:57 ===
+Items Sold
+Rice & Beef x 13 = M845
+Custard & Jelly (M18)
+Mineral Water (M6)
+
+TOTAL: M869.0
+PAID: M9000.0
+CHANGE: M8131.0
+----------------------------------------
+
+=== 2026-03-15 10:04:27 ===
+Items Sold
+Rice & Beef x 1 = M65
+Custard & Jelly (M18)
+Coca-Cola (M12)
+
+TOTAL: M95.0
+PAID: M100.0
+CHANGE: M5.0
+----------------------------------------
+
+=== 2026-03-15 10:19:59 ===
+=== RESTAURANT RECEIPT ===
+Date: Sun Mar 15 10:19:59 SAST 2026
+==========================
+Items Sold:
+Rice & Beef x 1 = M65
+Custard & Jelly (M18)
+Coca-Cola (M12)
+
+--------------------------
+SUBTOTAL: M95.00
+Payment Method: CASH
+PAID: M100.00
+CHANGE: M5.00
+==========================
+Thank you for dining with us!
+
+----------------------------------------
+
+=== 2026-03-15 10:53:01 ===
+=== RESTAURANT RECEIPT ===
+Date: Sun Mar 15 10:53:01 SAST 2026
+==========================
+Items Sold:
+Chocolate Cake (M25)
+
+--------------------------
+SUBTOTAL: M25.00
+Payment Method: CASH
+PAID: M444.00
+CHANGE: M419.00
+==========================
+Thank you for dining with us!
+
+----------------------------------------
+

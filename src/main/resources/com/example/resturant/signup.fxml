@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.resturant.SignupController"
+      alignment="CENTER"
+      spacing="15"
+      style="-fx-background-color: linear-gradient(to bottom right, #ffecd2, #fcb69f); -fx-padding: 40;">
+
+    <Label text="SIGN UP"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #d84315;"/>
+
+    <VBox spacing="10" style="-fx-padding: 25; -fx-background-color: rgba(255,255,255,0.85); -fx-background-radius: 15;">
+        <Label text="Username:" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <TextField fx:id="txtUsername" promptText="Enter username" style="-fx-font-size: 14px;"/>
+
+        <Label text="Password:" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <PasswordField fx:id="txtPassword" promptText="Enter password" style="-fx-font-size: 14px;"/>
+
+        <HBox spacing="15" alignment="CENTER" style="-fx-padding: 15 0 0 0;">
+            <Button text="Register" onAction="#handleSignup"
+                    style="-fx-background-color: #fb8c00; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button text="Back to Login" onAction="#backToLogin"
+                    style="-fx-background-color: #6a1b9a; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="lblMessage" text="" style="-fx-text-fill: red; -fx-font-weight: bold;"/>
+</VBox>

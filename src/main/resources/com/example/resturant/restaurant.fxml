@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" fitToHeight="true"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.resturant.RestaurantController"
+            style="-fx-background: transparent; -fx-background-color: transparent;">
+
+    <VBox fx:id="mainVBox"
+          alignment="TOP_CENTER"
+          spacing="15"
+          style="
+          -fx-background-image: url('download.jpeg');
+          -fx-background-size: cover;
+          -fx-background-position: center;
+          -fx-padding:20;
+          ">
+
+        <!-- HEADER - Semi-transparent for readability -->
+        <HBox alignment="CENTER_LEFT" spacing="15"
+              style="-fx-padding:10;
+                     -fx-background-color: rgba(0,0,0,0.5);
+                     -fx-background-radius:10;">
+
+            <ImageView fx:id="logoImageView" fitHeight="60" fitWidth="60" preserveRatio="true"/>
+
+            <Label text=" Selimo Restaurant"
+                   style="
+                   -fx-font-size:28px;
+                   -fx-font-weight:bold;
+                   -fx-text-fill:white;
+                   "/>
+
+        </HBox>
+
+        <!-- MAIN PANEL - Fully transparent background -->
+        <GridPane alignment="CENTER"
+                  hgap="30"
+                  vgap="25"
+                  style="
+                  -fx-padding:25;
+                  -fx-background-radius:15;
+                  ">
+
+            <!-- DINNER SECTION -->
+            <TitledPane text="DINNER"
+                        GridPane.columnIndex="0"
+                        GridPane.rowIndex="0"
+                        style="-fx-font-weight:bold; -fx-background-color: rgba(255,255,255,0.8);"
+                        expanded="true">
+
+                <VBox spacing="15" style="-fx-background-color: transparent;">
+
+                    <!-- Food Item 1 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgFood1" fitHeight="50" fitWidth="50" preserveRatio="true"/>
+                        <CheckBox fx:id="chkFood1" text="Rice &amp; Beef (M65)" style="-fx-background-color: transparent;"/>
+                        <Spinner fx:id="qtyFood1" prefWidth="70" style="-fx-background-color: white; -fx-background-radius:5;"/>
+                    </HBox>
+
+                    <!-- Food Item 2 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgFood2" fitHeight="50" fitWidth="50" preserveRatio="true"/>
+                        <CheckBox fx:id="chkFood2" text="Rice &amp; Chicken (M70)" style="-fx-background-color: transparent;"/>
+                        <Spinner fx:id="qtyFood2" prefWidth="70" style="-fx-background-color: white; -fx-background-radius:5;"/>
+                    </HBox>
+
+                    <!-- Food Item 3 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgFood3" fitHeight="50" fitWidth="50" preserveRatio="true"/>
+                        <CheckBox fx:id="chkFood3" text="Macaroni &amp; Beef (M60)" style="-fx-background-color: transparent;"/>
+                        <Spinner fx:id="qtyFood3" prefWidth="70" style="-fx-background-color: white; -fx-background-radius:5;"/>
+                    </HBox>
+
+                </VBox>
+            </TitledPane>
+
+            <!-- DESSERT SECTION -->
+            <TitledPane text="DESSERT"
+                        GridPane.columnIndex="1"
+                        GridPane.rowIndex="0"
+                        style="-fx-font-weight:bold; -fx-background-color: rgba(255,255,255,0.8);"
+                        expanded="true">
+
+                <VBox spacing="15" style="-fx-background-color: transparent;">
+                    <!-- Dessert Item 1 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgDessert1" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                        <RadioButton fx:id="rbDessert1" text="Custard &amp; Jelly (M18)" style="-fx-background-color: transparent;"/>
+                    </HBox>
+
+                    <!-- Dessert Item 2 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgDessert2" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                        <RadioButton fx:id="rbDessert2" text="Chocolate Cake (M25)" style="-fx-background-color: transparent;"/>
+                    </HBox>
+
+                    <!-- Dessert Item 3 -->
+                    <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: transparent;">
+                        <ImageView fx:id="imgDessert3" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                        <RadioButton fx:id="rbDessert3" text="Cupcake (M15)" style="-fx-background-color: transparent;"/>
+                    </HBox>
+                </VBox>
+            </TitledPane>
+
+            <!-- DRINKS SECTION -->
+            <TitledPane text="DRINKS"
+                        GridPane.columnIndex="0"
+                        GridPane.rowIndex="1"
+                        style="-fx-font-weight:bold; -fx-background-color: rgba(255,255,255,0.8);"
+                        expanded="true">
+
+                <VBox spacing="10" style="-fx-background-color: transparent;">
+                    <!-- Drink Images Row -->
+                    <HBox spacing="15" alignment="CENTER" style="-fx-background-color: transparent;">
+                        <VBox alignment="CENTER" spacing="5" style="-fx-background-color: transparent;">
+                            <ImageView fx:id="imgDrink1" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                            <Label text="Water" style="-fx-font-size:10px; -fx-background-color: transparent;"/>
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="5" style="-fx-background-color: transparent;">
+                            <ImageView fx:id="imgDrink2" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                            <Label text="Coke" style="-fx-font-size:10px; -fx-background-color: transparent;"/>
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="5" style="-fx-background-color: transparent;">
+                            <ImageView fx:id="imgDrink3" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                            <Label text="Orange" style="-fx-font-size:10px; -fx-background-color: transparent;"/>
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="5" style="-fx-background-color: transparent;">
+                            <ImageView fx:id="imgDrink4" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                            <Label text="Tea" style="-fx-font-size:10px; -fx-background-color: transparent;"/>
+                        </VBox>
+                        <VBox alignment="CENTER" spacing="5" style="-fx-background-color: transparent;">
+                            <ImageView fx:id="imgDrink5" fitHeight="40" fitWidth="40" preserveRatio="true"/>
+                            <Label text="Cappuccino" style="-fx-font-size:10px; -fx-background-color: transparent;"/>
+                        </VBox>
+                    </HBox>
+
+                    <!-- Drink Selection ComboBox -->
+                    <ComboBox fx:id="comboDrinks" promptText="Select a drink"
+                              style="-fx-background-radius:8; -fx-border-radius:8; -fx-background-color: white;"/>
+                </VBox>
+            </TitledPane>
+
+            <!-- PAYMENT SECTION -->
+            <VBox spacing="15"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="1"
+                  style="-fx-padding:10; -fx-background-color: rgba(255,255,255,0.8); -fx-background-radius:10;">
+
+                <!-- Amount Fields -->
+                <VBox spacing="8" style="-fx-background-color: transparent;">
+                    <Label text="Amounts" style="-fx-font-weight:bold; -fx-font-size:14px; -fx-background-color: transparent;"/>
+                    <TextField fx:id="txtTotal"
+                               promptText="Total"
+                               editable="false"
+                               style="-fx-background-radius:8; -fx-background-color: white;"/>
+                    <TextField fx:id="txtPaid"
+                               promptText="Paid"
+                               style="-fx-background-radius:8; -fx-background-color: white;"/>
+                    <TextField fx:id="txtChange"
+                               promptText="Change"
+                               editable="false"
+                               style="-fx-background-radius:8; -fx-background-color: white;"/>
+                </VBox>
+
+                <!-- Payment Method Selection -->
+                <VBox spacing="8" style="-fx-background-color: transparent;">
+                    <Label text="Payment Method" style="-fx-font-weight:bold; -fx-font-size:14px; -fx-background-color: transparent;"/>
+
+                    <!-- Define ToggleGroup once outside the RadioButtons -->
+                    <fx:define>
+                        <ToggleGroup fx:id="paymentGroup" />
+                    </fx:define>
+
+                    <HBox spacing="20" style="-fx-background-color: transparent;">
+                        <RadioButton fx:id="rbCash" text="CASH" selected="true" toggleGroup="$paymentGroup" style="-fx-background-color: transparent;"/>
+                        <RadioButton fx:id="rbCreditCard" text="CREDIT CARD" toggleGroup="$paymentGroup" style="-fx-background-color: transparent;"/>
+                    </HBox>
+                </VBox>
+
+                <!-- Credit Card Details Section (Initially Hidden) -->
+                <VBox fx:id="cardDetailsVBox" spacing="8" visible="false" managed="false" style="-fx-background-color: transparent;">
+                    <Label text="Card Details" style="-fx-font-weight:bold; -fx-font-size:14px; -fx-text-fill:#1e88e5; -fx-background-color: transparent;"/>
+
+                    <TextField fx:id="txtCardNumber"
+                               promptText="Card Number (16 digits)"
+                               style="-fx-background-radius:8; -fx-background-color: white;"/>
+
+                    <TextField fx:id="txtCardHolder"
+                               promptText="Card Holder Name"
+                               style="-fx-background-radius:8; -fx-background-color: white;"/>
+
+                    <HBox spacing="8" style="-fx-background-color: transparent;">
+                        <TextField fx:id="txtExpiryDate"
+                                   promptText="MM/YY"
+                                   prefWidth="100"
+                                   style="-fx-background-radius:8; -fx-background-color: white;"/>
+                        <TextField fx:id="txtCVV"
+                                   promptText="CVV"
+                                   prefWidth="80"
+                                   style="-fx-background-radius:8; -fx-background-color: white;"/>
+                    </HBox>
+
+                    <Label text="Test Card: 4111 1111 1111 1111, Any future date, Any CVV"
+                           style="-fx-font-size:11px; -fx-text-fill:#757575; -fx-font-style:italic; -fx-background-color: transparent;"/>
+                </VBox>
+
+                <!-- Process Payment Button -->
+                <Button text="PROCESS PAYMENT"
+                        onAction="#processPayment"
+                        prefWidth="200"
+                        style="
+                        -fx-background-color:#43a047;
+                        -fx-text-fill:white;
+                        -fx-font-weight:bold;
+                        -fx-background-radius:15;
+                        -fx-padding:8 20;
+                        -fx-font-size:14px;
+                        "/>
+            </VBox>
+
+            <!-- BUTTONS -->
+            <HBox alignment="CENTER"
+                  spacing="15"
+                  GridPane.columnIndex="0"
+                  GridPane.columnSpan="2"
+                  GridPane.rowIndex="2"
+                  style="-fx-padding:10 0 0 0; -fx-background-color: transparent;">
+
+                <Button text="Calculate Change"
+                        onAction="#calculateChange"
+                        style="
+                        -fx-background-color:#43a047;
+                        -fx-text-fill:white;
+                        -fx-font-weight:bold;
+                        -fx-background-radius:15;
+                        -fx-padding:6 20;
+                        "/>
+
+                <Button text="Reset"
+                        onAction="#resetSystem"
+                        style="
+                        -fx-background-color:#fb8c00;
+                        -fx-text-fill:white;
+                        -fx-font-weight:bold;
+                        -fx-background-radius:15;
+                        -fx-padding:6 20;
+                        "/>
+
+                <Button text="Exit"
+                        onAction="#exitSystem"
+                        style="
+                        -fx-background-color:#e53935;
+                        -fx-text-fill:white;
+                        -fx-font-weight:bold;
+                        -fx-background-radius:15;
+                        -fx-padding:6 20;
+                        "/>
+
+                <Button text="View Sales"
+                        onAction="#openFileManager"
+                        style="
+                        -fx-background-color:#1e88e5;
+                        -fx-text-fill:white;
+                        -fx-font-weight:bold;
+                        -fx-background-radius:15;
+                        -fx-padding:6 20;
+                        "/>
+
+            </HBox>
+
+            <columnConstraints>
+                <ColumnConstraints/>
+                <ColumnConstraints/>
+            </columnConstraints>
+
+            <rowConstraints>
+                <RowConstraints/>
+                <RowConstraints/>
+                <RowConstraints/>
+            </rowConstraints>
+
+        </GridPane>
+
+    </VBox>
+</ScrollPane>

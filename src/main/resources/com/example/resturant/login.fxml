@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.resturant.LoginController"
+      alignment="CENTER"
+      spacing="25"
+      style="
+      -fx-background-image: url('download.jpeg');
+      -fx-background-size: cover;
+      -fx-background-position: center;
+      -fx-padding: 50;
+      ">
+
+    <Label text="Restaurant Login"
+           style="
+           -fx-font-size: 30px;
+           -fx-font-weight: bold;
+           -fx-text-fill: white;
+           -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+           "/>
+
+    <VBox spacing="15"
+          alignment="CENTER"
+          style="
+          -fx-padding: 35;
+          -fx-background-color: rgba(0,0,0,0.65);
+          -fx-background-radius: 20;
+          -fx-effect: dropshadow(gaussian, black, 20, 0.5, 0, 0);
+          ">
+
+        <Label text="Username"
+               style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+
+        <TextField fx:id="txtUsername"
+                   promptText="Enter username"
+                   style="
+                   -fx-pref-width: 220;
+                   -fx-background-radius: 10;
+                   -fx-border-radius: 10;
+                   -fx-padding: 8;
+                   -fx-font-size: 14px;
+                   "/>
+
+        <Label text="Password"
+               style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+
+        <PasswordField fx:id="txtPassword"
+                       promptText="Enter password"
+                       style="
+                       -fx-pref-width: 220;
+                       -fx-background-radius: 10;
+                       -fx-border-radius: 10;
+                       -fx-padding: 8;
+                       -fx-font-size: 14px;
+                       "/>
+
+        <HBox spacing="15"
+              alignment="CENTER"
+              style="-fx-padding: 15 0 0 0;">
+
+            <Button text="Login"
+                    onAction="#handleLogin"
+                    style="
+                    -fx-background-color: #ff7043;
+                    -fx-text-fill: white;
+                    -fx-font-weight: bold;
+                    -fx-background-radius: 20;
+                    -fx-padding: 8 25;
+                    "/>
+
+            <Button text="Signup"
+                    onAction="#goToSignup"
+                    style="
+                    -fx-background-color: #42a5f5;
+                    -fx-text-fill: white;
+                    -fx-font-weight: bold;
+                    -fx-background-radius: 20;
+                    -fx-padding: 8 25;
+                    "/>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="lblMessage"
+           text=""
+           style="
+           -fx-text-fill: #ff5252;
+           -fx-font-weight: bold;
+           -fx-font-size: 13px;
+           "/>
+
+</VBox>
